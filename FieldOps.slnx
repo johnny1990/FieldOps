@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/docs/" />
+  <Folder Name="/src/">
+    <Project Path="src/FieldOps.API/FieldOps.API.csproj" Id="cbb5d459-7dde-4a28-b8b1-623cb7d18b14" />
+    <Project Path="src/FieldOps.Application/FieldOps.Application.csproj" Id="d48b6178-872f-412f-9422-15f210614d92" />
+    <Project Path="src/FieldOps.Domain/FieldOps.Domain.csproj" Id="43f6a111-eedd-4f6e-bf2a-1c91a7ac5095" />
+    <Project Path="src/FieldOps.Infrastructure/FieldOps.Infrastructure.csproj" Id="e3bc5327-3961-4bb1-aa7b-3e3bcd9ba0a4" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FieldOps.IntegrationTests/FieldOps.IntegrationTests.csproj" Id="3b7cbd2c-097e-4bae-a08e-b5533cc7cfae" />
+    <Project Path="tests/FieldOps.UnitTests/FieldOps.UnitTests.csproj" Id="288e9821-f4e2-4dd0-b370-9e9f1703777b" />
+  </Folder>
+</Solution>

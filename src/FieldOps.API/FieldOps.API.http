@@ -1,0 +1,11 @@
+@FieldOps.API_HostAddress = http://localhost:5012
+
+GET {{FieldOps.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{FieldOps.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
