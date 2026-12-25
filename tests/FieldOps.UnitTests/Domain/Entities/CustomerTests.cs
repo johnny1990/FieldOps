@@ -16,14 +16,14 @@ namespace FieldOps.UnitTests.Domain.Entities
                 "0712345678");
 
             // Assert
-            NUnit.Framework.Assert.Multiple(() =>
+            Assert.Multiple(() =>
             {
-                NUnit.Framework.Assert.That(customer.Id, Is.Not.EqualTo(Guid.Empty));
-                NUnit.Framework.Assert.That(customer.Name, Is.EqualTo("ABC Logistics"));
-                NUnit.Framework.Assert.That(customer.Code, Is.EqualTo("CUST001"));
-                NUnit.Framework.Assert.That(customer.Email, Is.EqualTo("contact@abc.com"));
-                NUnit.Framework.Assert.That(customer.PhoneNumber, Is.EqualTo("0712345678"));
-                NUnit.Framework.Assert.That(customer.IsActive, Is.True);
+                Assert.That(customer.Id, Is.Not.EqualTo(Guid.Empty));
+                Assert.That(customer.Name, Is.EqualTo("ABC Logistics"));
+                Assert.That(customer.Code, Is.EqualTo("CUST001"));
+                Assert.That(customer.Email, Is.EqualTo("contact@abc.com"));
+                Assert.That(customer.PhoneNumber, Is.EqualTo("0712345678"));
+                Assert.That(customer.IsActive, Is.True);
             });
         }
 
@@ -51,8 +51,8 @@ namespace FieldOps.UnitTests.Domain.Entities
                 null);
 
             // Assert
-            NUnit.Framework.Assert.That(customer.Email, Is.Null);
-            NUnit.Framework.Assert.That(customer.PhoneNumber, Is.Null);
+            Assert.That(customer.Email, Is.Null);
+            Assert.That(customer.PhoneNumber, Is.Null);
         }
 
         [TestCase(null)]
@@ -62,7 +62,7 @@ namespace FieldOps.UnitTests.Domain.Entities
             string? name)
         {
             // Act & Assert
-            NUnit.Framework.Assert.Throws<ArgumentException>(() =>
+            Assert.Throws<ArgumentException>(() =>
                 new Customer(name!, "CUST001"));
         }
 
@@ -73,7 +73,7 @@ namespace FieldOps.UnitTests.Domain.Entities
             var name = new string('A', 201);
 
             // Act & Assert
-            NUnit.Framework.Assert.Throws<ArgumentException>(() =>
+            Assert.Throws<ArgumentException>(() =>
                 new Customer(name, "CUST001"));
         }
 
@@ -84,7 +84,7 @@ namespace FieldOps.UnitTests.Domain.Entities
             string? code)
         {
             // Act & Assert
-            NUnit.Framework.Assert.Throws<ArgumentException>(() =>
+            Assert.Throws<ArgumentException>(() =>
                 new Customer("ABC Logistics", code!));
         }
 
@@ -95,7 +95,7 @@ namespace FieldOps.UnitTests.Domain.Entities
             var code = new string('A', 51);
 
             // Act & Assert
-            NUnit.Framework.Assert.Throws<ArgumentException>(() =>
+            Assert.Throws<ArgumentException>(() =>
                 new Customer("ABC Logistics", code));
         }
 
@@ -138,12 +138,12 @@ namespace FieldOps.UnitTests.Domain.Entities
                 "0723456789");
 
             // Assert
-            NUnit.Framework.Assert.Multiple(() =>
+            Assert.Multiple(() =>
             {
-                NUnit.Framework.Assert.That(customer.Name, Is.EqualTo("XYZ Transport"));
-                NUnit.Framework.Assert.That(customer.Code, Is.EqualTo("XYZ001"));
-                NUnit.Framework.Assert.That(customer.Email, Is.EqualTo("info@xyz.com"));
-                NUnit.Framework.Assert.That(customer.PhoneNumber, Is.EqualTo("0723456789"));
+                Assert.That(customer.Name, Is.EqualTo("XYZ Transport"));
+                Assert.That(customer.Code, Is.EqualTo("XYZ001"));
+                Assert.That(customer.Email, Is.EqualTo("info@xyz.com"));
+                Assert.That(customer.PhoneNumber, Is.EqualTo("0723456789"));
             });
         }
 
@@ -157,7 +157,7 @@ namespace FieldOps.UnitTests.Domain.Entities
             customer.Deactivate();
 
             // Assert
-            NUnit.Framework.Assert.That(customer.IsActive, Is.False);
+            Assert.That(customer.IsActive, Is.False);
         }
 
         [Test]
@@ -171,7 +171,7 @@ namespace FieldOps.UnitTests.Domain.Entities
             customer.Activate();
 
             // Assert
-            NUnit.Framework.Assert.That(customer.IsActive, Is.True);
+            Assert.That(customer.IsActive, Is.True);
         }
     }
 }
