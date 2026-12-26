@@ -1,10 +1,11 @@
 ﻿using FieldOps.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
+using FieldOps.Application.Abstractions.Persistence;
 
 namespace FieldOps.Infrastructure.Persistence
 {
     public class FieldOpsDbContext(DbContextOptions<FieldOpsDbContext> options)
-    : DbContext(options)
+    : DbContext(options), IFieldOpsDbContext
     {
         public DbSet<Customer> Customers => Set<Customer>();
         public DbSet<ServiceLocation> ServiceLocations => Set<ServiceLocation>();
